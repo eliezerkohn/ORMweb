@@ -1,0 +1,49 @@
+﻿@using ORMweb.Data
+@model List<Image>
+
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Image Gallery</h2>
+        <a href="/home/upload" class="btn btn-primary">Upload Image</a>
+    </div>
+
+    <div class="row">
+        @foreach (var image in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card">
+
+                    <img src="~/uploads/@image.FileName" class="img-fluid rounded shadow" style="height: 250px; object-fit: contain;">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="/home/viewImage?ID=@image.ID" class="text-decoration-none">
+                                @image.Title
+                            </a>
+                        </h5>
+                        <p class="card-text text-muted">
+                            <small>Uploaded: @image.DateUploaded.ToString("MMM dd, yyyy")</small>
+                        </p>
+                        <p class="card-text">
+                            <i class="bi bi-heart-fill text-danger"></i>
+                            <span class="likesCount" data-id="@image.ID">@image.Likes</span> likes
+                        </p>
+      
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    @if (Model.Count == 0)
+    {
+        <div class="alert alert-info">
+            No images uploaded yet. Be the first to <a href="/home/upload">upload an image</a>!
+        </div>
+
+    }
+</div>
+@section scripts {
+    <script src="~/js/Index.js"></script>
+}

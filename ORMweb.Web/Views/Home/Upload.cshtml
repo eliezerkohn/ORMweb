@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Upload Image";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <h2>Upload New Image</h2>
+
+            <form action="/home/Upload" method="post" enctype="multipart/form-data">
+                <div class="form-group mb-3">
+                    <label for="title">Image Title:</label>
+                    <input type="text" class="form-control" id="title" name="title" required>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label for="imageFile">Choose Image:</label>
+                    <input type="file" class="form-control" id="imageFile" name="form" accept="image/*" required>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Upload</button>
+                    <a href="/home/Index" class="btn btn-secondary">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

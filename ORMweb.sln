@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ORMweb.Web", "ORMweb.Web\ORMweb.Web.csproj", "{86E78365-AAF0-4A32-A061-B0E3395BDBA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ORMweb.Data", "ORMweb.Data\ORMweb.Data.csproj", "{71D7AC5F-F5FA-42D8-AFDF-082DF183613D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86E78365-AAF0-4A32-A061-B0E3395BDBA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86E78365-AAF0-4A32-A061-B0E3395BDBA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86E78365-AAF0-4A32-A061-B0E3395BDBA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86E78365-AAF0-4A32-A061-B0E3395BDBA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71D7AC5F-F5FA-42D8-AFDF-082DF183613D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71D7AC5F-F5FA-42D8-AFDF-082DF183613D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71D7AC5F-F5FA-42D8-AFDF-082DF183613D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71D7AC5F-F5FA-42D8-AFDF-082DF183613D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7A19F6BF-06DE-47B3-B79D-2EDC763C7AB8}
+	EndGlobalSection
+EndGlobal
